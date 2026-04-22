@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roça Forte — Gestão agrícola via WhatsApp</title>
+<meta name="description" content="Sistema de gestão agrícola via WhatsApp para médios produtores rurais. Registre atividades, estoque, financeiro e colheita conversando com o bot.">
+<meta property="og:title" content="Roça Forte">
+<meta property="og:description" content="Gestão agrícola via WhatsApp para médios produtores rurais.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #F9F7F4;
+  color: #1B1B1B;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+.logo {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: #2D6A4F;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 16px rgba(45, 106, 79, 0.18);
+}
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  color: #1B1B1B;
+  margin-bottom: 12px;
+}
+.tagline {
+  font-size: 18px;
+  font-weight: 400;
+  color: #6B7280;
+  max-width: 480px;
+  margin-bottom: 40px;
+}
+.badge {
+  display: inline-block;
+  padding: 7px 16px;
+  background: rgba(82, 183, 136, 0.12);
+  border: 1px solid rgba(82, 183, 136, 0.3);
+  color: #2D6A4F;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 9999px;
+  margin-bottom: 48px;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  max-width: 720px;
+  width: 100%;
+  margin-bottom: 48px;
+}
+.feature {
+  padding: 20px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  text-align: left;
+}
+.feature-icon { font-size: 24px; margin-bottom: 10px; }
+.feature-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1B1B1B;
+  margin-bottom: 4px;
+}
+.feature-desc {
+  font-size: 13px;
+  color: #6B7280;
+  line-height: 1.5;
+}
+footer {
+  padding: 24px;
+  text-align: center;
+  font-size: 13px;
+  color: #6B7280;
+  border-top: 1px solid #E5E7EB;
+}
+footer a {
+  color: #2D6A4F;
+  text-decoration: none;
+  font-weight: 500;
+}
+footer a:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  h1 { font-size: 36px; }
+  .tagline { font-size: 16px; }
+  .logo { width: 64px; height: 64px; font-size: 26px; margin-bottom: 24px; }
+}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="logo">RF</div>
+  <h1>Roça Forte</h1>
+  <p class="tagline">Gestão agrícola via WhatsApp para médios produtores rurais.</p>
+  <span class="badge">🌱 Em breve</span>
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon">🌾</div>
+      <div class="feature-title">Safras e talhões</div>
+      <div class="feature-desc">Cadastre safras, variedades e acompanhe conversão do plantio até a colheita.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">📦</div>
+      <div class="feature-title">Estoque inteligente</div>
+      <div class="feature-desc">Leia foto da nota fiscal, baixa automática a cada aplicação. FIFO real.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">💰</div>
+      <div class="feature-title">Custo real por safra</div>
+      <div class="feature-desc">Insumos + mão de obra + máquinas. Saiba o lucro líquido de cada lote.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">💬</div>
+      <div class="feature-title">Conversa no WhatsApp</div>
+      <div class="feature-desc">Registra tudo falando com o bot. Sem app, sem planilha.</div>
+    </div>
+  </div>
+</section>
+<footer>
+  Contato: <a href="mailto:gabrielmonticoon@outlook.com">gabrielmonticoon@outlook.com</a>
+</footer>
+</body>
+</html>
